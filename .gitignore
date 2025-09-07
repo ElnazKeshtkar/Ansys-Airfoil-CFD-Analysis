@@ -1,0 +1,6 @@
+*.rst
+*.rth
+*.bak
+*.log
+*_files/dp0/
+*_files/user_files/
